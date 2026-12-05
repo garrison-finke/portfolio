@@ -7,26 +7,23 @@ Garrison Finke
 I am a senior at the University of St. Thomas in St. Paul, Minnesota.
 
 ### Interests
+- Running and Lifting
 - Formula One
+- Automation and Puzzle Games (Factorio, TIS-100)
 
 ### Overview
 Skills, experiences, and strengths.
 
 ## Skills
-- Python (Pandas, Polars, NumPy, Seaborn)
-- Java (AWT, Swing)
-- C/C++
-- Excel
-- Jupyter Notebook
-- VS Code & Visual Studio
-- Eclipse
-- IntelliJ IDEA
-- Servant Leadership
+- Python (Pandas, Polars, NumPy, Seaborn) with VS Code and Jupyter Notebook
+- Java (AWT, Swing) with EclipseIntelliJ IDEA
+- C/C++ with Visual Studio
+- Microsoft Excel
 - Teamwork
-- Digital Awareness
 - Critical Thinking
-- Adaptability
 - Communication
+- Adaptability
+
 
 ## Projects & Experiences
 
