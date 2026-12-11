@@ -32,8 +32,8 @@ Keywords: JavaScript, Phaser, Web, Game, Group
 
 Group project for my Senior Capstone course.
 
-![Trash Sort Title Screen](assets/image/trash-sort-title-screen.png)
-![Trash Sort Gameplay](trash-sort-gameplay.png)
+![Trash Sort Title Screen](assets/images/trash-sort-title-screen.png)
+![Trash Sort Gameplay](assets/images/trash-sort-gameplay.png)
 [GitHub Repository](https://github.com/garrison-finke/trash-sort)
 
 ### Console Tetris
@@ -66,7 +66,7 @@ Keywords: Communication, Research, Presentation, Individual
 
 Research paper for my Sport Communication course
 
-![COMM 244 Presentation Title Slide](Final_Project_Title.png)
+![COMM 244 Presentation Title Slide](assets/images/Final_Project_Title.png)
 View and download the paper [here](assets/documents/Final_Project_Written_Submission_Copy.pdf)
 View and download the slide deck [here](assets/documents/Final_Project_Copy.pdf)
 
@@ -77,7 +77,7 @@ Keywords: Artificial Intelligence, Actuarial Science, Research, Presentation, Gr
 As part of my Risk Management & Insurance course, I completed a group project
 Research paper for my Risk Management & Insurance course.
 
-![COMM 244 Presentation Title Slide](COMM_244_Presentation_Title.png)
+![COMM 244 Presentation Title Slide](assets/images/COMM_244_Presentation_Title.png)
 View and download the paper [here](assets/documents/COMM_244_Research_Paper.pdf)
 View and download the slide deck [here](assets/documents/COMM_244_Research_Presentation.pdf)
 
