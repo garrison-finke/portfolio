@@ -31,6 +31,7 @@ My greatest skill is the ability to explain technical concepts and analyses to n
 Keywords: JavaScript, Phaser, Web, Game, Group
 
 Group project for my Senior Capstone course.
+
 ![Trash Sort Title Screen](assets/image/trash-sort-title-screen.png)
 ![Trash Sort Gameplay](trash-sort-gameplay.png)
 [GitHub Repository](https://github.com/garrison-finke/trash-sort)
@@ -64,6 +65,7 @@ For my Computer Graphics course, I completed four assignments series of demonstr
 Keywords: Communication, Research, Presentation, Individual
 
 Research paper for my Sport Communication course
+
 ![COMM 244 Presentation Title Slide](Final_Project_Title.png)
 View and download the paper [here](assets/documents/Final_Project_Written_Submission_Copy.pdf)
 View and download the slide deck [here](assets/documents/Final_Project_Copy.pdf)
