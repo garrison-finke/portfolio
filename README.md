@@ -30,7 +30,7 @@ My greatest skill is the ability to communicate the results of technical work an
 ### Trash Sort
 Keywords: JavaScript, Phaser, Web, Game, Group
 
-Group project for my Senior Capstone course. SOAR
+The Office for Sustainability Initiatives (OSI) at St. Thomas wanted a webpage featuring student projects related to sustainability in order to increase their outreach, provide a platform for people to learn more about sustainability, and demonstrate the University's commitment to sustainable practices. In order for this to come to fruition a gallery webpage as well as engaging and educational projects to fill it with were required. As part of the effort to fulfill the second of these needs, my group and I worked on the Trash Sort game over the course of the semester, primarily utilizing JavaScript along with the Phaser library. My own contributions included the foundational game logic, front-end design of the game and menu screens in adherence to St. Thomas brand specifications, and the architecture based on Phaser's Scene class employed in the back-end. We demonstrated our product to and solicited feedback from representatives of the OSI at several points throughout the process. By the end of the semester, we delivered a feature-complete and polished game that the OSI could include in their new page. 
 
 ![Trash Sort Title Screen](assets/images/trash-sort-title-screen.png)
 ![Trash Sort Gameplay](assets/images/trash-sort-gameplay.png)
@@ -39,7 +39,7 @@ Group project for my Senior Capstone course. SOAR
 ### Console Tetris
 Keywords: C++, Windows, Console, Game, Personal
 
-I created a Tetris clone that runs in the Windows console. It is built in C++ using the Windows API. I followed the layout and behavior of Tetris for the Nintendo Entertainment System, but imparted a unique style using ASCII art and the 16 colors available in the Windows console. Through this project, I learned about the execution loop of a game engine. FAILURE STORY
+As a personal project, I created a Tetris clone that runs in the Windows console. It is built in C++ using the Windows API. I modeled the layout and behavior after the original Tetris game for the Nintendo Entertainment System, but imparted a unique style using ASCII art and the 16 colors available in the Windows console. The most challenging part of this project was coming up with an algorithm for rotating the tetrominoes. For a long time during development, I had a bug where the piece would break out of the game board if you rotated it while it was against the edge. In order to fix this, I not only needed to rethink and rewrite my rotation algorithm, but also redesign the project so that the game board logic was distinct from the display logic. As a result of working through this difficulty, I realized both that test cases need to cover unexpected user behavior as well as typical program use, and the importance of following the principle of separation of concerns when coding.
 
 ![Console Tetris Title Screen](assets/images/tetris-title-screen.png)
 ![Console Tetris Gameplay](assets/images/tetris-game.png)
