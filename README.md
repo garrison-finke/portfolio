@@ -45,39 +45,18 @@ As a personal project, I created a Tetris clone that runs in the Windows console
 ![Console Tetris Gameplay](assets/images/tetris-game.png)
 [GitHub Repository](https://github.com/garrisonFinke/console-tetris)
 
-### Graphics Demos
-Keywords: JavaScript, Babylon, Web, Demo, Group, Individual
+### 3D to 2D Projections
+Keywords: JavaScript, Babylon, Web, Demo, Group
 
-For my Computer Graphics course, I completed four assignments series of demonstrations for my Computer Graphics course. SOAR
-
-![Shapes and Curves](assets/images/shapes-and-curves.png)
-[GitHub Repository](https://github.com/garrison-finke/cg-shapescurves2)
-
-![2D Animation](assets/images/2D-animation.gif)
-[GitHub Repository](https://github.com/garrison-finke/cg-animation2d)
+This is one of four main assignments which I completed for my Computer Graphics course, and we were partnered up for this one. My contributions were writing the functions to generate cone, cube, cylinder, and sphere models, adding the ability to turn the camera using the left and right arrow keys, and animating the rotation of the models about their x, y, or z axis. We were given the starter code for this assignment which included the framework for drawing to the canvas, but did not include documentation of the intended design for the features we were meant to implement. As a result, even after I understood how a feature worked, it was still unclear where in the code it was handled. There were a few instances where I tried one approach for a couple hours, only to realize that I wasn't on the intended path. While this was frustrating, I knew I could figure it out if I continued to experiment, plan ahead, and persist. I kept at it and came out the other side with a much better understanding of how to contribute to an existing codebase, on top of a pretty cool demonstration.
 
 ![3D Projections](assets/images/3D-projection.png)
 [GitHub Repository](https://github.com/garrison-finke/cg-3dprojections)
 
-![Illumination](assets/images/illumination.png)
-[GitHub Repository](https://github.com/john9872stthomasedu/cg-illumination)
-
 ### The Rise of Formula One in the United States
 Keywords: Communication, Research, Presentation, Individual
 
-Research paper for my Sport Communication course
-
-![COMM 244 Presentation Title Slide](assets/images/Final_Project_Title.png)
-
-View and download the paper [here](assets/documents/Final_Project_Written_Submission_Copy.pdf)
-
-View and download the slide deck [here](assets/documents/Final_Project_Copy.pdf)
-
-### Artificial Intelligence in Actuarial Science
-Keywords: Artificial Intelligence, Actuarial Science, Research, Presentation, Group
-
-As part of my Risk Management & Insurance course, I completed a group project
-Research paper for my Risk Management & Insurance course.
+My final project for my Sport Communication course was on how Formula One became popular in the United States after being a primarily European phenomenon for the first seven decades of its existence. This project encompassed both a research paper and a presentation. Throughout both, I discuss the history of Formula One races, drivers, and teams in the United States, how the organization and its fans create and share content, and obstacles to growth for the sport such as the lack of representation for certain demographics, its affluent branding, and political conflict. Since my majors are technical, I don't have the opportunity to do a lot of research in many of my classes. This was a great chance to exercise that muscle again while learning more about one of my favorite sports. I practiced going through the revision process, as well as the skills of evaluating sources and substantiating claims. As a cherry on top, this research paper holds the title of the largest single piece of writing that I've ever completed individually. This means that I had to learn how to create a clear structure for the paper and maintain the reader's attention at scale.
 
 ![COMM 244 Presentation Title Slide](assets/images/COMM_244_Presentation_Title.png)
 
@@ -85,10 +64,22 @@ View and download the paper [here](assets/documents/COMM_244_Research_Paper.pdf)
 
 View and download the slide deck [here](assets/documents/COMM_244_Research_Presentation.pdf)
 
+### Artificial Intelligence in Actuarial Science
+Keywords: Artificial Intelligence, Actuarial Science, Research, Presentation, Group
+
+The final project of my Risk Management & Insurance course also included both a research paper and a presentation, though this time the research paper was considerably shorter and I was able to work with two of my peers. While this project dealt with generative artificial intelligence, I had only been declared as Computer Science major for a couple of weeks at the time we were working on it. Nonetheless, I was responsible for the Technical Role of AI in Actuarial Science section of the paper and its corresponding slides in the presentation. I discussed how actuaries were already using AI for the generation of code to reduce the amount of time spent on repetitive data-wrangling tasks or to convert code from one language to another. Ultimately I concluded that AI was best at creating simple yet accurate models which actuaries could then use their specific expertise to build upon. Later in my internships, I would get to experience for myself how AI could be utilized in the work of actuaries.
+
+![ACSC 220 Presentation Title Slide](assets/images/Final_Project_Title.png)
+
+View and download the paper [here](assets/documents/Final_Project_Written_Submission_Copy.pdf)
+
+View and download the slide deck [here](assets/documents/Final_Project_Copy.pdf)
 
 ## Resume
 View and download my resume [here](assets/documents/Garrison_Finke_Resume.pdf)
 
 
 ## Holistic Signature Work Reflection
-1000-1200 words
+One problem that as both an Actuarial Science and Computer Science major is the use of generative artificial intelligence for business-focused analysis. This issue connects to the values of St. Thomas and the common good... I believe artificial intelligence is a powerful tool for frontend work like when I made an HTML dashboard to display reserve ranges. This situation shows how I plan to continue to expand both my actuarial and computer science skillsets. While I am a technically-oriented person, my goal is to be a business leader.
+
+Story about internship
